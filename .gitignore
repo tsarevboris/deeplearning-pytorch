@@ -1,3 +1,5 @@
 .venv
 notebooks/runs/*
 notebooks/models/*
+*.egg-info
+__pycache__
